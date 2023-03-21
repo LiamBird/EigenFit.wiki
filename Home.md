@@ -1,4 +1,4 @@
-# What does EigenfFit do?
+# What does EigenFit do?
 EigenFit is designed for fitting Raman map data, especially:
 * data with a low signal-to-noise ratio (SNR)
 * maps where the spectra at some locations contain only noise
